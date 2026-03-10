@@ -1,0 +1,16 @@
+[
+  { "ticker": "SOUN", "name": "SoundHound AI",       "category": "AI Infrastructure", "hype": 94 },
+  { "ticker": "BBAI", "name": "BigBear.ai",           "category": "AI Infrastructure", "hype": 78 },
+  { "ticker": "IREN", "name": "Iris Energy",          "category": "AI Infrastructure", "hype": 87 },
+  { "ticker": "DOCN", "name": "DigitalOcean",         "category": "AI Infrastructure", "hype": 72 },
+  { "ticker": "NVEI", "name": "Nuvei Corp",           "category": "AI Fintech",        "hype": 71 },
+  { "ticker": "CWAN", "name": "Clearwater Analytics", "category": "AI Fintech",        "hype": 74 },
+  { "ticker": "RDDT", "name": "Reddit Inc",           "category": "AI Data",           "hype": 96 },
+  { "ticker": "DUOL", "name": "Duolingo",             "category": "AI Applications",   "hype": 89 },
+  { "ticker": "GTLB", "name": "GitLab",               "category": "AI Applications",   "hype": 84 },
+  { "ticker": "HIMS", "name": "Hims & Hers",          "category": "AI Health",         "hype": 91 },
+  { "ticker": "RXRX", "name": "Recursion Pharma",     "category": "AI Health",         "hype": 85 },
+  { "ticker": "AMBA", "name": "Ambarella",            "category": "AI Chips",          "hype": 80 },
+  { "ticker": "ACHR", "name": "Archer Aviation",      "category": "AI Mobility",       "hype": 93 },
+  { "ticker": "JOBY", "name": "Joby Aviation",        "category": "AI Mobility",       "hype": 88 }
+]

@@ -16,7 +16,7 @@ export default function useSignals() {
     setLoading(false);
   }, []);
 
-  useEffect(() => { load(); const iv = setInterval(load, 30 * 60 * 1000); return () => clearInterval(iv); }, [load]);
+  useEffect(() => { load(); const iv = setInterval(load, 2 * 60 * 60 * 1000); return () => clearInterval(iv); }, [load]);
 
   return { data, loading, lastUpdated, load };
 }
